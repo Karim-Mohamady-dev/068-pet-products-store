@@ -176,9 +176,16 @@ export default function App() {
   const badgeLabel = (b?: string) => (b === 'new' ? t('product.badgeNew') : b === 'sale' ? t('product.badgeSale') : b === 'best' ? t('product.badgeBest') : '')
   const tile = (p: Product, big = false) => {
     const Icon = ICONS[p.icon] || Package
+    if (!p.image) {
+      return (
+        <div className="flex items-center justify-center rounded-2xl" style={{ backgroundColor: p.color, height: big ? 240 : 160 }}>
+          <Icon size={big ? 96 : 64} weight="duotone" className="text-white opacity-90" />
+        </div>
+      )
+    }
     return (
-      <div className="flex items-center justify-center rounded-2xl" style={{ backgroundColor: p.color, height: big ? 240 : 160 }}>
-        <Icon size={big ? 96 : 64} weight="duotone" className="text-white opacity-90" />
+      <div className="overflow-hidden rounded-2xl" style={{ height: big ? 240 : 160 }}>
+        <img src={p.image} alt={L(p.nameEn, p.nameAr)} loading="lazy" className="h-full w-full object-cover" />
       </div>
     )
   }

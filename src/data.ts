@@ -1,6 +1,6 @@
 export type Spec = { labelEn: string; labelAr: string; valueEn: string; valueAr: string }
 export type Product = {
-  id: string; category: string; icon: string; color: string; price: number; oldPrice?: number
+  id: string; category: string; icon: string; color: string; image: string; price: number; oldPrice?: number
   nameEn: string; nameAr: string; descEn: string; descAr: string
   rating: number; reviews: number; stock: number; badge?: string
   specs: Spec[]; extra?: Record<string, string>
@@ -15,6 +15,7 @@ export const PRODUCTS: Product[] = [
     "category": "food",
     "icon": "Bone",
     "color": "#0E7C6B",
+    "image": "https://images.pexels.com/photos/18168206/pexels-photo-18168206/free-photo-of-dog-dogs.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 749.37,
     "nameEn": "Salmon kibble for dogs",
     "nameAr": "طعام سلمون للكلاب",
@@ -59,6 +60,7 @@ export const PRODUCTS: Product[] = [
     "category": "toys",
     "icon": "Cat",
     "color": "#E8762D",
+    "image": "https://images.pexels.com/photos/32557420/pexels-photo-32557420/free-photo-of-adorable-black-and-white-cat-sitting-indoors.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 199.63,
     "nameEn": "Catnip mouse toy",
     "nameAr": "لعبة فأر بالنعناع البري",
@@ -102,6 +104,7 @@ export const PRODUCTS: Product[] = [
     "category": "food",
     "icon": "Bird",
     "color": "#7A5C8A",
+    "image": "https://images.pexels.com/photos/37383886/pexels-photo-37383886/free-photo-of-colorful-parrot-feeding-from-human-hand-in-garden.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 249.29,
     "nameEn": "Seed mix for birds",
     "nameAr": "خلطة بذور للطيور",
@@ -146,6 +149,7 @@ export const PRODUCTS: Product[] = [
     "category": "care",
     "icon": "Fish",
     "color": "#3E63DD",
+    "image": "https://images.pexels.com/photos/18528201/pexels-photo-18528201/free-photo-of-a-large-aquarium-with-many-fish-swimming-in-it.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 549.71,
     "nameEn": "Aquarium filter 60L",
     "nameAr": "فلتر حوض 60 لتر",
@@ -189,6 +193,7 @@ export const PRODUCTS: Product[] = [
     "category": "food",
     "icon": "Rabbit",
     "color": "#5F7A54",
+    "image": "https://images.pexels.com/photos/27107874/pexels-photo-27107874/free-photo-of-portrait-of-a-golden-retriever-puppy.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 179.87,
     "nameEn": "Timothy hay for rabbits",
     "nameAr": "تبن تيموثي للأرانب",
@@ -233,6 +238,7 @@ export const PRODUCTS: Product[] = [
     "category": "beds",
     "icon": "Dog",
     "color": "#0E7C6B",
+    "image": "https://images.pexels.com/photos/20680840/pexels-photo-20680840/free-photo-of-white-puppy-dog.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 1199.13,
     "nameEn": "Orthopedic dog bed",
     "nameAr": "سرير كلاب طبي",
@@ -278,6 +284,7 @@ export const PRODUCTS: Product[] = [
     "category": "care",
     "icon": "PawPrint",
     "color": "#E8762D",
+    "image": "https://images.pexels.com/photos/144608/pexels-photo-144608.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 299.41,
     "nameEn": "Oatmeal pet shampoo",
     "nameAr": "شامبو شوفان للحيوانات",
@@ -321,6 +328,7 @@ export const PRODUCTS: Product[] = [
     "category": "toys",
     "icon": "Bird",
     "color": "#7A5C8A",
+    "image": "https://images.pexels.com/photos/33585484/pexels-photo-33585484/free-photo-of-relaxed-gray-tabby-cat-lounging-by-the-window.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 349.59,
     "nameEn": "Feather wand toy",
     "nameAr": "لعبة عصا الريش",
@@ -365,6 +373,7 @@ export const PRODUCTS: Product[] = [
     "category": "toys",
     "icon": "Bone",
     "color": "#0E7C6B",
+    "image": "https://images.pexels.com/photos/32113856/pexels-photo-32113856/free-photo-of-adorable-jack-russell-terrier-puppy-outdoors.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 249.11,
     "nameEn": "Natural chew bone",
     "nameAr": "عظمة مضغ طبيعية",
@@ -408,6 +417,7 @@ export const PRODUCTS: Product[] = [
     "category": "accessories",
     "icon": "Fish",
     "color": "#3E63DD",
+    "image": "https://images.pexels.com/photos/39040811/pexels-photo-39040811/free-photo-of-playful-tabby-cat-lounging-on-yellow-sofa.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 449.83,
     "nameEn": "Cat litter 10L",
     "nameAr": "رمل قطط 10 لتر",
@@ -452,6 +462,7 @@ export const PRODUCTS: Product[] = [
     "category": "accessories",
     "icon": "Dog",
     "color": "#E8762D",
+    "image": "https://images.pexels.com/photos/7256826/pexels-photo-7256826.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 399.27,
     "nameEn": "Reflective dog leash",
     "nameAr": "مقود كلاب عاكس",
@@ -495,6 +506,7 @@ export const PRODUCTS: Product[] = [
     "category": "beds",
     "icon": "Rabbit",
     "color": "#5F7A54",
+    "image": "https://images.pexels.com/photos/755834/pexels-photo-755834.jpeg?cs=tinysrgb&dpr=1&w=500",
     "price": 499.19,
     "nameEn": "Hideaway for small pets",
     "nameAr": "مخبأ للحيوانات الصغيرة",
