@@ -193,7 +193,7 @@ export const PRODUCTS: Product[] = [
     "category": "food",
     "icon": "Rabbit",
     "color": "#5F7A54",
-    "image": "https://images.pexels.com/photos/27107874/pexels-photo-27107874/free-photo-of-portrait-of-a-golden-retriever-puppy.jpeg?cs=tinysrgb&dpr=1&w=500",
+    "image": "https://images.pexels.com/photos/35740440/pexels-photo-35740440.jpeg?auto=compress&cs=tinysrgb&w=500",
     "price": 179.87,
     "nameEn": "Timothy hay for rabbits",
     "nameAr": "تبن تيموثي للأرانب",
